@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Shoply</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+            color: #333;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #0066cc;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            color: #0066cc;
+            margin: 25px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #eee;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        .nav-links {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .nav-links a {
+            margin: 0 10px;
+            color: #0066cc;
+            text-decoration: none;
+        }
+        
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        
+        .features {
+            margin: 20px 0;
+        }
+        
+        .features li {
+            margin: 8px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .features li:before {
+            content: "✓";
+            color: #0066cc;
+            position: absolute;
+            left: 0;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .stat-box {
+            flex: 1;
+            min-width: 120px;
+            margin: 10px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .stat-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0066cc;
+            display: block;
+        }
+        
+        .buttons {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 5px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+        }
+        
+        .btn-primary {
+            background: #0066cc;
+            color: white;
+        }
+        
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #0066cc;
+            border: 1px solid #ddd;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .stats {
+                flex-direction: column;
+            }
+            
+            .stat-box {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <div class="nav-links">
+            <a href="login.html">Login</a>
+        </div>
+
+        <!-- Title -->
+        <h1>About Shoply</h1>
+        
+        <!-- Introduction -->
+        <p>
+            Welcome to Shoply! We're an online store that started in 2015 with one simple goal: 
+            to make shopping easy and affordable for everyone.
+        </p>
+
+        <!-- What We Do -->
+        <h2>What We Do</h2>
+        <p>
+            We sell quality products at fair prices. From electronics to clothing, 
+            we carefully select each item in our store to ensure you get the best value.
+        </p>
+
+        <!-- Why Choose Us -->
+        <h2>Why Choose Shoply</h2>
+        <ul class="features">
+            <li>Quality products from trusted brands</li>
+            <li>Fast and reliable shipping</li>
+            <li>Easy 30-day returns</li>
+            <li>Secure payment options</li>
+            <li>24/7 customer support</li>
+            <li>Best prices guaranteed</li>
+        </ul>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-box">
+                <span class="stat-number">5M+</span>
+                <span>Customers</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number">50+</span>
+                <span>Countries</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number">10K+</span>
+                <span>Products</span>
+            </div>
+        </div>
+
+        <!-- Our Team -->
+        <h2>Our Team</h2>
+        <p>
+            We're a small team passionate about making your shopping experience better. 
+            Every team member works hard to ensure you're satisfied with every purchase.
+        </p>
+
+        <!-- Contact -->
+        <h2>Contact Us</h2>
+        <p>Email: support@shoply.com</p>
+        <p>Phone: 0123456789</p>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <a href="index.html" class="btn btn-primary">Start Shopping</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+            <br><br>
+            <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2025 Shoply. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
